@@ -47,7 +47,8 @@
     "eslint-plugin-jsx-a11y": "^6.5.1",
     "eslint-plugin-react": "^7.29.4",
     "eslint-plugin-react-hooks": "^4.3.0",
-    "jest": "^30.4.2",
+    "jest": "^30.5.0",
+    "jest-environment-jsdom": "^30.5.0",
     "jest-junit": "^17.0.0",
     "postcss": "^8.5.30",
     "tailwindcss": "^4.3.3"
@@ -64,6 +65,8 @@
     "@istanbuljs/load-nyc-config": {
       "js-yaml": "4.3.2"
     },
-    "js-yaml@>=3 <4.3.2": "4.3.2"
+    "js-yaml@>=3 <4.3.2": "4.3.2",
+    "minimatch@>=7 <11.0.8": "11.0.8",
+    "glob@>=9 <14.0.6": "14.0.6"
   }
 }
